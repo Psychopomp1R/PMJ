@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PMJ Net - Internet Service Provider</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ==============================
+     NAVBAR
+     ============================== -->
+<nav>
+  <a href="#hero" class="nav-logo">
+    <div class="logo-icon">P</div>
+    PMJ Net
+  </a>
+
+  <ul class="nav-links">
+    <li><a href="#hero">Home</a></li>
+    <li><a href="#packages">Paket</a></li>
+    <li><a href="#why">Keunggulan</a></li>
+    <li><a href="#coverage">Jangkauan</a></li>
+    <li><a href="#contact">Kontak</a></li>
+  </ul>
+
+  <div class="nav-right">
+    <div class="nav-phone">📞 <span>(+62) 812 3456 7890</span></div>
+    <a href="#contact" class="btn-primary">Berlangganan Sekarang</a>
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- ==============================
+     HERO
+     ============================== -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+
+  <div class="hero-content">
+    <div class="hero-badge">
+      <div class="dot-pulse"></div>
+      🌐 Jaringan Aktif 24/7
+    </div>
+    <h1 class="hero-title">
+      Internet<br>
+      Service<br>
+      <span class="highlight">Provider.</span>
+    </h1>
+    <p class="hero-subtitle">
+      PMJ Net penyedia jasa layanan internet yang berkualitas, cepat dan terpercaya.
+      Koneksi stabil tanpa batas untuk rumah dan bisnis Anda.
+    </p>
+    <div class="hero-actions">
+      <a href="#packages" class="btn-primary">Lihat Paket</a>
+      <a href="#contact"  class="btn-outline">Hubungi Kami</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <h3>5K+</h3>
+        <p>Pelanggan Aktif</p>
+      </div>
+      <div class="stat-item">
+        <h3>99.9%</h3>
+        <p>Uptime Jaringan</p>
+      </div>
+      <div class="stat-item">
+        <h3>24/7</h3>
+        <p>Support Teknis</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hero visual / logo -->
+  <div class="hero-visual">
+    <div class="hero-logo-big">
+      <div class="orbit-ring orbit-1"><div class="orbit-dot"></div></div>
+      <div class="orbit-ring orbit-2"><div class="orbit-dot"></div></div>
+      <div class="hex-logo">
+        <div class="hex-shape">
+          <svg viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <polygon points="80,10 145,45 145,115 80,150 15,115 15,45"
+                     fill="rgba(0,201,177,0.1)" stroke="rgba(0,201,177,0.5)" stroke-width="1.5"/>
+            <polygon points="80,25 130,52.5 130,107.5 80,135 30,107.5 30,52.5"
+                     fill="rgba(0,201,177,0.08)" stroke="rgba(0,201,177,0.3)" stroke-width="1"/>
+            <text x="80" y="100" font-family="sans-serif" font-weight="900"
+                  font-size="72" fill="#00C9B1" text-anchor="middle">P</text>
+          </svg>
+        </div>
+      </div>
+      <div class="hero-logo-text">PMJ NET</div>
+      <div class="hero-logo-sub">INTERNET SERVICE PROVIDER</div>
+    </div>
+  </div>
+</section>
+
+<!-- ==============================
+     WHY US
+     ============================== -->
+<section id="why">
+  <div class="why-grid">
+    <!-- Left: text + feature cards -->
+    <div>
+      <span class="section-tag">⚡ Kenapa PMJ Net?</span>
+      <h2 class="section-title">Teknologi Fiber Optik<br><span style="color:var(--teal)">Terdepan</span></h2>
+      <p class="section-desc">
+        Kami menggunakan infrastruktur fiber optik terbaru untuk memastikan koneksi yang stabil,
+        cepat, dan aman untuk semua kebutuhan Anda.
+      </p>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feat-icon">⚡</div>
+          <h4>Kecepatan Tinggi</h4>
+          <p>Hingga 1 Gbps dengan teknologi fiber optik terkini</p>
+        </div>
+        <div class="feature-card">
+          <div class="feat-icon">🛡️</div>
+          <h4>100% No FUP</h4>
+          <p>Tidak ada batasan kuota, nikmati internet tanpa hambatan</p>
+        </div>
+        <div class="feature-card">
+          <div class="feat-icon">🔧</div>
+          <h4>Support 24/7</h4>
+          <p>Tim teknisi siap membantu kapan saja Anda butuhkan</p>
+        </div>
+        <div class="feature-card">
+          <div class="feat-icon">💳</div>
+          <h4>Harga Terjangkau</h4>
+          <p>Paket fleksibel sesuai kebutuhan dan anggaran Anda</p>
+        </div>
+        <div class="feature-card">
+          <div class="feat-icon">📡</div>
+          <h4>Jaringan Luas</h4>
+          <p>Coverage area yang terus berkembang di seluruh wilayah</p>
+        </div>
+        <div class="feature-card">
+          <div class="feat-icon">🔒</div>
+          <h4>Koneksi Aman</h4>
+          <p>Proteksi jaringan dari ancaman siber untuk keamanan data Anda</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right: speed meter -->
+    <div class="why-visual">
+      <div class="speed-meter">
+        <div class="meter-label">KECEPATAN DOWNLOAD</div>
+        <div class="meter-arc"></div>
+        <div class="meter-value">1000</div>
+        <div class="meter-unit">Mbps</div>
+        <div style="margin-top:20px;padding-top:16px;border-top:1px solid rgba(0,201,177,0.1);
+                    display:flex;justify-content:space-between;font-size:0.78rem;">
+          <div><div style="color:var(--teal);font-weight:700">1ms</div><div style="color:var(--gray)">Latency</div></div>
+          <div><div style="color:var(--teal);font-weight:700">99.9%</div><div style="color:var(--gray)">Uptime</div></div>
+          <div><div style="color:var(--teal);font-weight:700">0 FUP</div><div style="color:var(--gray)">Kuota</div></div>
+        </div>
+      </div>
+      <div class="ping-cards">
+        <div class="ping-card">⬇️ Download <span class="ping-val">985 Mbps</span></div>
+        <div class="ping-card">⬆️ Upload    <span class="ping-val">912 Mbps</span></div>
+        <div class="ping-card">📶 Ping      <span class="ping-val">1 ms</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==============================
+     PACKAGES
+     ============================== -->
+<section id="packages">
+  <div class="packages-header">
+    <span class="section-tag">💎 Paket Internet</span>
+    <h2 class="section-title">Pilih Paket <span style="color:var(--teal)">Terbaik</span></h2>
+    <p class="section-desc">Paket internet berkualitas tinggi dengan harga yang terjangkau. Semua paket tanpa batas FUP.</p>
+  </div>
+
+  <div class="packages-grid">
+    <!-- Starter -->
+    <div class="pkg-card">
+      <div class="pkg-name">STARTER</div>
+      <p style="color:var(--gray);font-size:0.85rem">Cocok untuk pengguna rumahan</p>
+      <div class="pkg-speed">20 <span>Mbps</span></div>
+      <div class="pkg-price">Rp 150.000 <sub>/bulan</sub></div>
+      <div class="pkg-divider"></div>
+      <ul class="pkg-features">
+        <li>Kecepatan 20 Mbps</li>
+        <li>Tanpa batas FUP</li>
+        <li>1 IP Public</li>
+        <li>Support via WhatsApp</li>
+        <li>Instalasi gratis</li>
+      </ul>
+      <a href="#contact" class="pkg-btn btn-outline">Pilih Paket</a>
+    </div>
+
+    <!-- Basic (Featured) -->
+    <div class="pkg-card featured">
+      <div class="pkg-badge">POPULER</div>
+      <div class="pkg-name">BASIC</div>
+      <p style="color:var(--gray);font-size:0.85rem">Paling banyak dipilih pelanggan</p>
+      <div class="pkg-speed">50 <span>Mbps</span></div>
+      <div class="pkg-price">Rp 250.000 <sub>/bulan</sub></div>
+      <div class="pkg-divider"></div>
+      <ul class="pkg-features">
+        <li>Kecepatan 50 Mbps</li>
+        <li>Tanpa batas FUP</li>
+        <li>1 IP Public</li>
+        <li>Support 24/7</li>
+        <li>Instalasi gratis</li>
+        <li>Router WiFi gratis</li>
+      </ul>
+      <a href="#contact" class="pkg-btn btn-primary">Pilih Paket</a>
+    </div>
+
+    <!-- Pro -->
+    <div class="pkg-card">
+      <div class="pkg-name">PRO</div>
+      <p style="color:var(--gray);font-size:0.85rem">Untuk kebutuhan bisnis</p>
+      <div class="pkg-speed">100 <span>Mbps</span></div>
+      <div class="pkg-price">Rp 450.000 <sub>/bulan</sub></div>
+      <div class="pkg-divider"></div>
+      <ul class="pkg-features">
+        <li>Kecepatan 100 Mbps</li>
+        <li>Tanpa batas FUP</li>
+        <li>2 IP Public</li>
+        <li>Support prioritas 24/7</li>
+        <li>Instalasi gratis</li>
+        <li>Router WiFi premium</li>
+        <li>SLA 99.9% uptime</li>
+      </ul>
+      <a href="#contact" class="pkg-btn btn-outline">Pilih Paket</a>
+    </div>
+
+    <!-- Business -->
+    <div class="pkg-card">
+      <div class="pkg-name">BUSINESS</div>
+      <p style="color:var(--gray);font-size:0.85rem">Untuk usaha menengah</p>
+      <div class="pkg-speed">200 <span>Mbps</span></div>
+      <div class="pkg-price">Rp 750.000 <sub>/bulan</sub></div>
+      <div class="pkg-divider"></div>
+      <ul class="pkg-features">
+        <li>Kecepatan 200 Mbps</li>
+        <li>Tanpa batas FUP</li>
+        <li>4 IP Public</li>
+        <li>Dedicated line</li>
+        <li>Instalasi gratis</li>
+        <li>Teknisi on-site</li>
+        <li>SLA 99.9% uptime</li>
+      </ul>
+      <a href="#contact" class="pkg-btn btn-outline">Pilih Paket</a>
+    </div>
+
+    <!-- Enterprise -->
+    <div class="pkg-card">
+      <div class="pkg-name">ENTERPRISE</div>
+      <p style="color:var(--gray);font-size:0.85rem">Solusi korporasi</p>
+      <div class="pkg-speed">500 <span>Mbps</span></div>
+      <div class="pkg-price">Rp 1.500.000 <sub>/bulan</sub></div>
+      <div class="pkg-divider"></div>
+      <ul class="pkg-features">
+        <li>Kecepatan 500 Mbps</li>
+        <li>Tanpa batas FUP</li>
+        <li>8 IP Public</li>
+        <li>Dedicated fiber</li>
+        <li>Instalasi gratis</li>
+        <li>NOC monitoring</li>
+        <li>SLA 99.99% uptime</li>
+      </ul>
+      <a href="#contact" class="pkg-btn btn-outline">Pilih Paket</a>
+    </div>
+
+    <!-- Custom -->
+    <div class="pkg-card" style="display:flex;flex-direction:column;justify-content:center;
+         align-items:center;text-align:center;background:rgba(0,201,177,0.04);
+         border:1.5px dashed rgba(0,201,177,0.3);">
+      <div style="font-size:3rem;margin-bottom:16px">🚀</div>
+      <div class="pkg-name">CUSTOM / 1 GBPS</div>
+      <p style="color:var(--gray);font-size:0.85rem;margin-top:8px;max-width:200px">
+        Butuh paket khusus? Hubungi kami untuk solusi yang disesuaikan
+      </p>
+      <div style="margin:20px 0;font-family:'Syne',sans-serif;font-size:1.1rem;font-weight:700;color:var(--white)">
+        Harga Nego
+      </div>
+      <a href="#contact" class="pkg-btn btn-primary" style="width:100%;text-align:center">Hubungi Kami</a>
+    </div>
+  </div>
+</section>
+
+<!-- ==============================
+     HOW IT WORKS
+     ============================== -->
+<section id="how">
+  <div style="text-align:center">
+    <span class="section-tag">📋 Cara Berlangganan</span>
+    <h2 class="section-title">Proses <span style="color:var(--teal)">Mudah &amp; Cepat</span></h2>
+    <p class="section-desc" style="margin:0 auto">
+      Berlangganan PMJ Net hanya dalam 4 langkah sederhana. Nikmati internet cepat dalam hitungan hari.
+    </p>
+  </div>
+
+  <div class="steps-grid">
+    <div class="step">
+      <div class="step-num">1</div>
+      <h4>Pilih Paket</h4>
+      <p>Pilih paket internet yang sesuai dengan kebutuhan dan anggaran Anda</p>
+    </div>
+    <div class="step">
+      <div class="step-num">2</div>
+      <h4>Daftar Online</h4>
+      <p>Isi formulir pendaftaran atau hubungi tim kami via WhatsApp</p>
+    </div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <h4>Survei Lokasi</h4>
+      <p>Tim teknisi kami akan survei dan memastikan jangkauan jaringan</p>
+    </div>
+    <div class="step">
+      <div class="step-num">4</div>
+      <h4>Aktifasi &amp; Nikmati</h4>
+      <p>Instalasi selesai, langsung nikmati internet cepat tanpa batas!</p>
+    </div>
+  </div>
+</section>
+
+<!-- ==============================
+     COVERAGE
+     ============================== -->
+<section id="coverage">
+  <div class="coverage-inner">
+    <!-- Left: list -->
+    <div>
+      <span class="section-tag">📍 Area Jangkauan</span>
+      <h2 class="section-title">Tersedia di <span style="color:var(--teal)">Wilayah Anda</span></h2>
+      <p class="section-desc">Jaringan PMJ Net terus berkembang. Cek apakah area Anda sudah terjangkau.</p>
+
+      <ul class="coverage-list">
+        <li>Kecamatan Sukasari     <span class="cov-status cov-active">Aktif</span></li>
+        <li>Kecamatan Coblong      <span class="cov-status cov-active">Aktif</span></li>
+        <li>Kecamatan Cibeunying  <span class="cov-status cov-active">Aktif</span></li>
+        <li>Kecamatan Antapani    <span class="cov-status cov-active">Aktif</span></li>
+        <li>Kecamatan Gedebage    <span class="cov-status cov-active">Aktif</span></li>
+        <li>Kecamatan Mandalajati <span class="cov-status cov-soon">Segera</span></li>
+        <li>Kecamatan Arcamanik   <span class="cov-status cov-soon">Segera</span></li>
+      </ul>
+
+      <div style="margin-top:28px">
+        <a href="#contact" class="btn-primary">Cek Jangkauan Area Saya</a>
+      </div>
+    </div>
+
+    <!-- Right: map placeholder -->
+    <div>
+      <div class="map-placeholder">
+        <div class="map-pulse"></div>
+        <div class="map-pulse"></div>
+        <div class="map-pulse"></div>
+        <div class="map-pulse"></div>
+        <svg width="300" height="280" viewBox="0 0 300 280" fill="none"
+             xmlns="http://www.w3.org/2000/svg" style="opacity:0.15">
+          <line x1="0"   y1="70"  x2="300" y2="70"  stroke="#00C9B1" stroke-width="0.5"/>
+          <line x1="0"   y1="140" x2="300" y2="140" stroke="#00C9B1" stroke-width="0.5"/>
+          <line x1="0"   y1="210" x2="300" y2="210" stroke="#00C9B1" stroke-width="0.5"/>
+          <line x1="75"  y1="0"   x2="75"  y2="280" stroke="#00C9B1" stroke-width="0.5"/>
+          <line x1="150" y1="0"   x2="150" y2="280" stroke="#00C9B1" stroke-width="0.5"/>
+          <line x1="225" y1="0"   x2="225" y2="280" stroke="#00C9B1" stroke-width="0.5"/>
+          <path d="M60,80 L120,60 L180,70 L220,90 L240,130 L230,170 L200,200
+                   L160,220 L120,210 L80,190 L60,160 L50,120 Z"
+                stroke="#00C9B1" stroke-width="1" fill="rgba(0,201,177,0.05)"/>
+        </svg>
+        <div style="position:absolute;bottom:20px;left:50%;transform:translateX(-50%)">
+          <span class="map-label">PETA JANGKAUAN PMJ NET</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==============================
+     TESTIMONIALS
+     ============================== -->
+<section id="testimonials">
+  <span class="section-tag">💬 Testimoni Pelanggan</span>
+  <h2 class="section-title">Apa Kata <span style="color:var(--teal)">Mereka?</span></h2>
+  <p class="section-desc" style="margin:0 auto">
+    Ribuan pelanggan telah mempercayakan koneksi internet mereka kepada PMJ Net.
+  </p>
+
+  <div class="testi-grid">
+    <div class="testi-card">
+      <div class="stars">★★★★★</div>
+      <p class="testi-text">"Sejak pakai PMJ Net, streaming Netflix dan main game online jadi lancar banget. Ping rendah, tidak pernah putus. Recommended banget!"</p>
+      <div class="testi-author">
+        <div class="avatar">AR</div>
+        <div class="author-info">
+          <strong>Ahmad Rizky</strong>
+          <span>Pelanggan Paket Pro</span>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="stars">★★★★★</div>
+      <p class="testi-text">"Harga terjangkau, kecepatan mantap, dan tim supportnya cepat respon. Sudah 2 tahun berlangganan dan tidak pernah kecewa!"</p>
+      <div class="testi-author">
+        <div class="avatar">SN</div>
+        <div class="author-info">
+          <strong>Siti Nurhaliza</strong>
+          <span>Pelanggan Paket Basic</span>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="stars">★★★★★</div>
+      <p class="testi-text">"Untuk kebutuhan bisnis warnet saya, paket Business PMJ Net sangat cocok. Stabil 24 jam dan teknisinya profesional."</p>
+      <div class="testi-author">
+        <div class="avatar">BD</div>
+        <div class="author-info">
+          <strong>Budi Dharma</strong>
+          <span>Pelanggan Paket Business</span>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="stars">★★★★☆</div>
+      <p class="testi-text">"Work from home jadi lebih produktif. Video call tidak pernah putus, upload file cepat. PMJ Net pilihan tepat untuk WFH!"</p>
+      <div class="testi-author">
+        <div class="avatar">DM</div>
+        <div class="author-info">
+          <strong>Dewi Maharani</strong>
+          <span>Pelanggan Paket Basic</span>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="stars">★★★★★</div>
+      <p class="testi-text">"Instalasi cepat, teknisinya ramah dan profesional. Langsung bisa dipakai di hari yang sama. Terima kasih PMJ Net!"</p>
+      <div class="testi-author">
+        <div class="avatar">HF</div>
+        <div class="author-info">
+          <strong>Hendra Firmansyah</strong>
+          <span>Pelanggan Paket Starter</span>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="stars">★★★★★</div>
+      <p class="testi-text">"Sudah coba banyak provider, PMJ Net yang paling stabil di area saya. No FUP benar-benar terasa bedanya untuk keluarga besar."</p>
+      <div class="testi-author">
+        <div class="avatar">YP</div>
+        <div class="author-info">
+          <strong>Yusuf Prasetyo</strong>
+          <span>Pelanggan Paket Pro</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==============================
+     FAQ
+     ============================== -->
+<section id="faq-section">
+  <div id="faq">
+    <div class="faq-header">
+      <span class="section-tag">❓ FAQ</span>
+      <h2 class="section-title">Pertanyaan yang <span style="color:var(--teal)">Sering Ditanya</span></h2>
+      <p class="section-desc" style="margin:0 auto">
+        Temukan jawaban atas pertanyaan umum seputar layanan PMJ Net.
+      </p>
+    </div>
+
+    <div class="faq-item open" onclick="toggleFAQ(this)">
+      <button class="faq-q">Apakah PMJ Net benar-benar No FUP? <span class="faq-arrow">▾</span></button>
+      <div class="faq-a">Ya, semua paket PMJ Net tidak memiliki batasan kuota (No FUP). Anda dapat menggunakan internet sepuasnya tanpa khawatir kecepatan akan turun karena pemakaian berlebihan.</div>
+    </div>
+    <div class="faq-item" onclick="toggleFAQ(this)">
+      <button class="faq-q">Berapa lama proses pemasangan? <span class="faq-arrow">▾</span></button>
+      <div class="faq-a">Proses survei dan instalasi biasanya membutuhkan waktu 1-3 hari kerja setelah pendaftaran, tergantung kesiapan infrastruktur di lokasi Anda.</div>
+    </div>
+    <div class="faq-item" onclick="toggleFAQ(this)">
+      <button class="faq-q">Apakah ada biaya pemasangan? <span class="faq-arrow">▾</span></button>
+      <div class="faq-a">PMJ Net memberikan gratis biaya instalasi dan pemasangan perangkat untuk semua paket. Anda hanya membayar biaya langganan bulanan.</div>
+    </div>
+    <div class="faq-item" onclick="toggleFAQ(this)">
+      <button class="faq-q">Bagaimana cara pembayaran tagihan? <span class="faq-arrow">▾</span></button>
+      <div class="faq-a">Pembayaran dapat dilakukan melalui transfer bank, dompet digital (GoPay, OVO, Dana), atau pembayaran tunai melalui agen/teknisi PMJ Net di area Anda.</div>
+    </div>
+    <div class="faq-item" onclick="toggleFAQ(this)">
+      <button class="faq-q">Apa yang harus dilakukan jika internet bermasalah? <span class="faq-arrow">▾</span></button>
+      <div class="faq-a">Hubungi tim support kami yang aktif 24/7 melalui WhatsApp, telepon, atau email. Tim teknisi kami akan segera menangani dan menyelesaikan masalah Anda.</div>
+    </div>
+    <div class="faq-item" onclick="toggleFAQ(this)">
+      <button class="faq-q">Bisakah upgrade atau downgrade paket? <span class="faq-arrow">▾</span></button>
+      <div class="faq-a">Ya, Anda dapat melakukan upgrade atau downgrade paket kapan saja dengan menghubungi tim customer service kami. Perubahan akan efektif pada siklus tagihan berikutnya.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ==============================
+     CTA BANNER
+     ============================== -->
+<section id="cta">
+  <div class="cta-box">
+    <span class="section-tag">🚀 Mulai Sekarang</span>
+    <h2 class="cta-title">Siap Nikmati Internet<br><span style="color:var(--teal)">Super Cepat?</span></h2>
+    <p class="cta-desc">Bergabung dengan ribuan pelanggan PMJ Net. Daftar sekarang dan rasakan perbedaannya!</p>
+    <div class="cta-actions">
+      <a href="#packages" class="btn-primary" style="font-size:1rem;padding:14px 32px">Pilih Paket Sekarang</a>
+      <a href="https://wa.me/6281234567890" class="btn-outline" style="font-size:1rem;padding:14px 32px">💬 WhatsApp Kami</a>
+    </div>
+  </div>
+</section>
+
+<!-- ==============================
+     CONTACT
+     ============================== -->
+<section id="contact">
+  <div class="contact-grid">
+    <!-- Left: info -->
+    <div class="contact-info">
+      <span class="section-tag">📞 Hubungi Kami</span>
+      <h2 class="section-title">Kami Siap <span style="color:var(--teal)">Membantu</span></h2>
+      <p class="section-desc">Hubungi tim kami untuk informasi lebih lanjut, cek ketersediaan area, atau daftar sekarang.</p>
+
+      <div class="contact-items">
+        <div class="contact-item">
+          <div class="c-icon">📞</div>
+          <div>
+            <div class="c-label">Telepon</div>
+            <div class="c-value">(+62) 812 3456 7890</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="c-icon">💬</div>
+          <div>
+            <div class="c-label">WhatsApp</div>
+            <div class="c-value">(+62) 812 3456 7890</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="c-icon">📧</div>
+          <div>
+            <div class="c-label">Email</div>
+            <div class="c-value">info@pmjnet.id</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="c-icon">📍</div>
+          <div>
+            <div class="c-label">Alamat Kantor</div>
+            <div class="c-value">Jl. Raya Sukasari No.12, Bandung</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="c-icon">🕐</div>
+          <div>
+            <div class="c-label">Jam Operasional</div>
+            <div class="c-value">Senin–Sabtu, 08.00–21.00 WIB</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right: form -->
+    <div>
+      <div class="contact-form">
+        <h3 style="font-family:'Syne',sans-serif;font-weight:800;font-size:1.3rem;margin-bottom:24px">
+          Form Pendaftaran / Pertanyaan
+        </h3>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Nama Lengkap</label>
+            <input type="text" placeholder="Nama Anda">
+          </div>
+          <div class="form-group">
+            <label>Nomor HP / WhatsApp</label>
+            <input type="tel" placeholder="+62...">
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Alamat Lengkap</label>
+          <input type="text" placeholder="Alamat instalasi">
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Paket yang Diminati</label>
+            <select>
+              <option value="">Pilih Paket</option>
+              <option>Starter – 20 Mbps</option>
+              <option>Basic – 50 Mbps</option>
+              <option>Pro – 100 Mbps</option>
+              <option>Business – 200 Mbps</option>
+              <option>Enterprise – 500 Mbps</option>
+              <option>Custom / 1 Gbps</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Keperluan</label>
+            <select>
+              <option value="">Pilih Keperluan</option>
+              <option>Rumahan</option>
+              <option>Bisnis / Warnet</option>
+              <option>Kantor</option>
+              <option>Lainnya</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Pesan / Pertanyaan</label>
+          <textarea placeholder="Tulis pertanyaan atau informasi tambahan..."></textarea>
+        </div>
+        <button class="btn-primary"
+                style="width:100%;padding:14px;font-size:0.95rem"
+                onclick="submitForm()">
+          Kirim &amp; Daftar Sekarang 🚀
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==============================
+     FOOTER
+     ============================== -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="#hero" class="nav-logo" style="font-size:1.6rem">
+        <div class="logo-icon">P</div>
+        PMJ Net
+      </a>
+      <p>PMJ Net adalah penyedia layanan internet fiber optik berkualitas tinggi yang berkomitmen memberikan koneksi terbaik untuk masyarakat Indonesia.</p>
+      <div class="social-links">
+        <a class="social-btn" href="#">f</a>
+        <a class="social-btn" href="#">ig</a>
+        <a class="social-btn" href="#">yt</a>
+        <a class="social-btn" href="#">tw</a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h5>Navigasi</h5>
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#packages">Paket Internet</a></li>
+        <li><a href="#why">Keunggulan</a></li>
+        <li><a href="#coverage">Area Jangkauan</a></li>
+        <li><a href="#testimonials">Testimoni</a></li>
+        <li><a href="#contact">Kontak</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h5>Paket</h5>
+      <ul>
+        <li><a href="#packages">Starter 20 Mbps</a></li>
+        <li><a href="#packages">Basic 50 Mbps</a></li>
+        <li><a href="#packages">Pro 100 Mbps</a></li>
+        <li><a href="#packages">Business 200 Mbps</a></li>
+        <li><a href="#packages">Enterprise 500 Mbps</a></li>
+        <li><a href="#packages">Custom / 1 Gbps</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h5>Informasi</h5>
+      <ul>
+        <li><a href="#">Kebijakan Privasi</a></li>
+        <li><a href="#">Syarat &amp; Ketentuan</a></li>
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Karir</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <span>© 2025 PMJ Net. Seluruh hak cipta dilindungi.</span>
+    <span>Dibuat dengan ❤️ untuk Indonesia</span>
+  </div>
+</footer>
+
+<!-- WhatsApp Floating Button -->
+<a href="https://wa.me/6281234567890" class="wa-float" target="_blank">💬</a>
+
+<!-- JS -->
+<script src="script.js"></script>
+
+</body>
+</html>
